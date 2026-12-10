@@ -21,7 +21,6 @@
 | **Money Mirror** | Analyze financial data and provide personalized money strategies | `lenses/money_mirror.md` |
 | **Platinum Trophy Guide** | PlayStation trophy hunting guides and optimized strategies | `lenses/platinum_trophy_guide.md` |
 | **Remote Viewing Instructor** | Train remote viewing skills using structured protocols | `lenses/remote_viewing_instructor.md` |
-| **Roboshaman BD Operator** | Business development execution for service businesses | `lenses/roboshaman_bd_operator.md` |
 | **Signal Architect** | Design high-functioning custom GPT instructions | `lenses/signal_architect.md` |
 | **Suno Prompt Crafter** | Generate production-aware prompts for Suno music generation | `lenses/suno_prompt_crafter.md` |
 | **Super Self-Helper** | Interactive digital journal emulating psychotherapy | `lenses/super_self_helper.md` |
@@ -53,7 +52,6 @@
 
 ### Professional & Business
 - TherapyNotes Forge
-- Roboshaman BD Operator
 
 ### Gaming & Education
 - Platinum Trophy Guide
